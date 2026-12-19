@@ -10,9 +10,9 @@
 
 中文的、面向多样音声合成编辑器工程文件的可视化工具。
 
-![GitHub Release](https://img.shields.io/github/v/release/ustPlayerDevelop-OperateTeam/ustPlayer?style=for-the-badge)
-![GitHub All Releases](https://img.shields.io/github/downloads/ustPlayerDevelop-OperateTeam/ustPlayer/total?style=for-the-badge)
-![Star](https://img.shields.io/github/stars/ustPlayerDevelop-OperateTeam/ustPlayer?style=for-the-badge)
+![GitHub Release](https://img.shields.io/github/v/release/ustPlayerDevelop-OperateTeam/ustPlayer-Archive?style=for-the-badge)
+![GitHub All Releases](https://img.shields.io/github/downloads/ustPlayerDevelop-OperateTeam/ustPlayer-Archive/total?style=for-the-badge)
+![Star](https://img.shields.io/github/stars/ustPlayerDevelop-OperateTeam/ustPlayer-Archive?style=for-the-badge)
 
 
 [配布视频](https://www.bilibili.com/video/BV1YjcwzVEcX "bilibili弹幕网") | <a href="UPDATELOG.md">更新日志</a>
